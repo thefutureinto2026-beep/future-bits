@@ -1,0 +1,4 @@
+numpy
+matplotlib
+# optional, only for pytorch_sgd.py:
+# torch
