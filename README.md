@@ -9,6 +9,7 @@ This repository has the code for every [Future Bits](https://www.youtube.com/@fu
 | # | Video | Code | Topics |
 |---|---|---|---|
 | 001 | [Gradient Descent: How AI Learns](https://youtu.be/THr-mbs8fps) | [`001-gradient-descent/`](001-gradient-descent/) | loss, slope, update rule, learning rate |
+| 002 | [Can One Typo Fool a Line? Linear Regression](https://youtu.be/XwWI-vxSKoo) | [`002-linear-regression/`](002-linear-regression/) | linear regression, squared error, absolute error, outliers |
 
 New videos are added here as they are published.
 
