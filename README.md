@@ -10,6 +10,7 @@ This repository has the code for every [Future Bits](https://www.youtube.com/@fu
 |---|---|---|---|
 | 001 | [Gradient Descent: How AI Learns](https://youtu.be/THr-mbs8fps) | [`001-gradient-descent/`](001-gradient-descent/) | loss, slope, update rule, learning rate |
 | 002 | [Can One Typo Fool a Line? Linear Regression](https://youtu.be/XwWI-vxSKoo) | [`002-linear-regression/`](002-linear-regression/) | linear regression, squared error, absolute error, outliers |
+| 003 | [Who Gets Blamed? Backpropagation in 10 Lines of Python](https://youtu.be/DAZQilE7Kvc) | [`003-backpropagation/`](003-backpropagation/) | backpropagation, chain rule, gradient check |
 
 New videos are added here as they are published.
 
