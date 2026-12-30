@@ -1,6 +1,6 @@
 # 003 · Who Gets Blamed? Backpropagation in 10 Lines of Python
 
-▶️ **Watch it on YouTube:** [Future Bits](https://www.youtube.com/@futurebits-y9d)
+▶️ **Watch the video:** https://youtu.be/DAZQilE7Kvc
 
 ▶️ **Run it in your browser, no install:** [Open in Colab](https://colab.research.google.com/github/thefutureinto2026-beep/future-bits/blob/main/003-backpropagation/backpropagation.ipynb)
 
